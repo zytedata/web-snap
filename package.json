@@ -5,7 +5,7 @@
   "dependencies": {
     "@ghostery/adblocker-playwright": "2.14.1",
     "cross-fetch": "4.1.0",
-    "html-minifier-next": "5.x",
+    "html-minifier-next": "9.x",
     "lightningcss": "1.x",
     "mri": "1.2.0",
     "playwright": "1.61.1",
